@@ -8,7 +8,7 @@
   {{- range $p.featured }}
   <article class="project">
     <div class="meta project-meta">{{ .years }} · {{ .stack }}</div>
-    <h2 class="project-title">{{ with .url }}<a href="{{ . }}">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}</h2>
+    <h2 class="project-title">{{ with .url }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}</h2>
     <p class="project-desc">{{ .description }}</p>
   </article>
   {{- end }}
@@ -19,14 +19,14 @@
   <table>
     {{- range $p.previous }}
     <tr>
-      <td class="prev-name">{{ with .url }}<a href="{{ . }}">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}</td>
+      <td class="prev-name">{{ with .url }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}</td>
       <td class="prev-desc">{{ .description }}</td>
       <td class="prev-years">{{ .years }}</td>
     </tr>
     {{- end }}
   </table>
 </div>
-<p class="projects-more">More small projects are on my <a href="https://github.com/mammuth">GitHub</a>.</p>
+<p class="projects-more">More small projects are on my <a href="https://github.com/mammuth" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
 
 {{- with $p.freelance }}
 <div class="projects-label">Freelance</div>
