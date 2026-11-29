@@ -81,6 +81,81 @@ code {
   }
 }
 
+/* Blog index: grouped by year, title + summary */
+.post-list {
+  margin-top: 2.5em;
+}
+
+.post-year {
+  display: grid;
+  grid-template-columns: 6ch 1fr;
+  gap: 0 2ch;
+  padding: 1.5em 0;
+  border-top: 1px dashed color-mix(in srgb, currentColor 20%, transparent);
+}
+
+.post-year:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.post-year-label {
+  font-family: "Roboto Mono", monospace;
+  font-weight: bold;
+  color: var(--maincolor);
+  padding-top: 0.15em;
+}
+
+.post-year-items {
+  display: flex;
+  flex-direction: column;
+  gap: 2em;
+}
+
+.post-item-meta {
+  font-size: 0.8em;
+}
+
+.post-item-lang {
+  font-size: 0.85em;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  padding: 0 0.45em;
+  margin-left: 0.3em;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+}
+
+.post-item-title {
+  font-size: 1.1rem;
+  line-height: 1.45;
+  margin: 0.3em 0 0.4em;
+}
+
+.post-item-title::before {
+  content: none;
+}
+
+.post-item-title a {
+  border-bottom-width: 2px;
+}
+
+.post-item-summary {
+  margin: 0;
+  opacity: 0.75;
+  max-width: 62ch;
+}
+
+@media (max-width: 600px) {
+  .post-year {
+    grid-template-columns: 1fr;
+  }
+
+  .post-year-label {
+    margin-bottom: 0.8em;
+  }
+}
+
 /* Notice for old posts (shortcode: archived) */
 .archived-note {
   margin: 1.5em 0 2em;
