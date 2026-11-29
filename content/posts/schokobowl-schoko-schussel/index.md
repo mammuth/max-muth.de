@@ -1,8 +1,12 @@
 +++
 date = '2013-07-28'
 title = 'Schoko Bowl / Schoko Schüssel selber machen'
+description = 'Eine Schüssel aus Schokolade mit nur zwei Zutaten: Schokolade und ein Luftballon. Anleitung mit Bildern.'
 author = "Max Muth"
 tags = ['diy', 'archive']
+
+[params]
+  language = 'de'
 +++
 
 Dieser Artikel fällt etwas aus dem Schema meiner typischen Beiträge heraus, allerdings möchte ich diese „Erfahrung" teilen 🙂

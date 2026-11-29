@@ -1,6 +1,7 @@
 +++
 date = '2014-02-19'
 title = 'Android About & Share Dialog / WebView within Dialog'
+description = 'A small Java class for Android that shows About and Share dialogs with HTML content in a WebView.'
 author = "Max Muth"
 tags = ['android', 'archive']
 +++

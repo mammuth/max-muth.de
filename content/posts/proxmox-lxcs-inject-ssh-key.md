@@ -1,6 +1,7 @@
 +++
 date = '2025-12-16'
 title = 'Inject SSH keys into LXCs when using Proxmox Helper Scripts'
+description = "A small bash loop that copies the Proxmox host's SSH keys into every LXC container created with the Proxmox helper scripts."
 author = "Max Muth"
 tags = ['self-hosting', 'homelab', 'proxmox']
 +++

@@ -1,6 +1,7 @@
 +++
 date = '2015-04-24'
 title = 'Debian/Ubuntu Server Setup: Initial checklist for hardening SSH'
+description = 'A short checklist for the first minutes on a fresh Debian/Ubuntu server: a sudo user, key-based SSH, no root login and automatic updates.'
 author = "Max Muth"
 tags = ['linux', 'security', 'archive']
 +++

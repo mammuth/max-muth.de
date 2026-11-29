@@ -1,8 +1,12 @@
 +++
 date = '2013-05-18'
 title = 'Android Animationen Tutorial'
+description = 'Eigene Übergangsanimationen beim Öffnen und Schließen von Activities in Android mit overridePendingTransition.'
 author = "Max Muth"
 tags = ['android', 'archive']
+
+[params]
+  language = 'de'
 +++
 
 {{< archived lang="de" note="`overridePendingTransition()` ist seit Android 14 (API 34) deprecated – stattdessen `overrideActivityTransition()` verwenden." >}}

@@ -1,6 +1,7 @@
 +++
 date = '2013-09-17'
 title = 'Add Parent-Page links to Breadcrumbs in WordPress'
+description = "Add a parent-page link to your WordPress theme's breadcrumbs with a few lines of PHP."
 author = "Max Muth"
 tags = ['wordpress', 'archive']
 +++

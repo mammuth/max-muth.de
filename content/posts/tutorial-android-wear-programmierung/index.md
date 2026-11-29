@@ -1,8 +1,12 @@
 +++
 date = '2015-03-30'
 title = 'Android Wear Programmierung – Tutorial'
+description = 'Schritt-für-Schritt-Tutorial für eine Android-Wear-App, die dich regelmäßig an die Uhrzeit erinnert – inklusive Sync zwischen Smartphone und Uhr.'
 author = "Max Muth"
 tags = ['android', 'archive']
+
+[params]
+  language = 'de'
 +++
 
 {{< archived lang="de" note="Android Wear heißt seit 2018 Wear OS. `GoogleApiClient`, `WatchViewStub` & Co. sind inzwischen deprecated – für neue Apps die aktuelle [Wear OS Dokumentation](https://developer.android.com/training/wearables) nutzen." >}}
