@@ -1,0 +1,93 @@
+# Rendered by layouts/_default/projects.html (content/projects/index.md).
+# `url` is optional: without it the title is shown unlinked.
+
+[freelance]
+until = 2020
+websites = 34
+webapps = 17
+mobileapps = 11
+
+[[featured]]
+name = "Tank Navigator"
+url = "https://www.tank-navigator.de"
+years = "2013–now"
+stack = "Android"
+description = "Mobile app with real-time fuel prices for all 15,000 petrol stations in Germany. 300,000+ downloads and 5,000–10,000 users per day. Official data partner of the Bundeskartellamt."
+
+[[featured]]
+name = "Home Assistant: FRITZ!Box integration"
+url = "https://www.home-assistant.io/integrations/fritz/"
+years = "2019–2021"
+stack = "Python"
+description = "Original implementation of the official AVM FRITZ!Box integration in Home Assistant: presence detection, router state like IP address and bandwidth, and toggling access profiles or call forwarding."
+
+[[featured]]
+name = "reading-notes.com"
+url = "https://reading-notes.com"
+years = "2019–now"
+stack = "Django"
+description = "A browsable dashboard for your favorite Kindle clippings and highlights."
+
+[[featured]]
+name = "Hörbert"
+url = "https://github.com/mammuth/hoerbert"
+years = "2026"
+stack = "Rust"
+description = "TeamSpeak music bot and soundboard, controlled from a shared web UI or chat commands."
+
+[[previous]]
+name = "TUM.sexy"
+url = "https://tum.sexy"
+years = "2015–20"
+description = "Links, redirects and resources for students at TU Munich. Handed over to the TUM.dev developer group."
+
+[[previous]]
+name = "Bitcoin Arbitrage Bot"
+url = "https://github.com/mammuth/bitcoin-arbitrage-trading-bot"
+years = "2017"
+description = "Trading bot that exploits price spreads between cryptocurrency exchanges."
+
+[[previous]]
+name = "GDPR Scanner"
+url = "https://github.com/mammuth/gdpr-scanner"
+years = "2018"
+description = "Crawls websites and checks them for GDPR violations."
+
+[[previous]]
+name = "BSB Seat Reservation"
+years = "2017–18"
+description = "Reservation system for 1,000 seats in the reading room of the Bavarian State Library. iOS app, code quality and release management."
+
+[[previous]]
+name = "RSS Filter Bot"
+url = "https://github.com/mammuth/rss-filter-bot"
+years = "2026"
+description = "Filters RSS feeds and sends matching items to ntfy, mail, Discord and more."
+
+[[previous]]
+name = "Photo Advent Calendar"
+url = "https://photo-advent-calendar.vercel.app"
+years = "2024"
+description = "A digital photo advent calendar for your family."
+
+[[previous]]
+name = "Slack → GitLab Emoji Sync"
+url = "https://github.com/mammuth/slack_gitlab_emoji_sync"
+years = "2024"
+description = "Syncs your custom Slack emojis to GitLab."
+
+[[previous]]
+name = "Ghost Call"
+description = "Android app to call your contacts with a hidden number."
+
+[[previous]]
+name = "Simple FRITZ!Box Configuration"
+description = "Android app to configure your FRITZ!Box from your phone."
+
+[[previous]]
+name = "Rendite Rechner"
+description = "Android app that checks a property's rental yield from four numbers."
+
+[[previous]]
+name = "Fail Button"
+description = "Android soundboard: the big red button that plays a fail sound."

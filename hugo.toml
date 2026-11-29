@@ -23,6 +23,12 @@ pygmentscodefencesguesssyntax = true
     url = "/posts/"
     weight = 2
 
+  [[menu.main]]
+    identifier = "projects"
+    name = "Projects"
+    url = "/projects/"
+    weight = 3
+
   [[menu.footer]]
     identifier = "legal"
     name = "Legal"

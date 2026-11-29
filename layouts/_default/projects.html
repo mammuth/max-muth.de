@@ -1,0 +1,40 @@
+{{ define "main" }}
+{{- $p := site.Data.projects -}}
+<h1 class="page-title">{{ .Title }}</h1>
+{{ .Content }}
+
+<div class="projects-label">Featured</div>
+<div class="projects-featured">
+  {{- range $p.featured }}
+  <article class="project">
+    <div class="meta project-meta">{{ .years }} · {{ .stack }}</div>
+    <h2 class="project-title">{{ with .url }}<a href="{{ . }}">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}</h2>
+    <p class="project-desc">{{ .description }}</p>
+  </article>
+  {{- end }}
+</div>
+
+<div class="projects-label">Previous</div>
+<div class="projects-previous">
+  <table>
+    {{- range $p.previous }}
+    <tr>
+      <td class="prev-name">{{ with .url }}<a href="{{ . }}">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}</td>
+      <td class="prev-desc">{{ .description }}</td>
+      <td class="prev-years">{{ .years }}</td>
+    </tr>
+    {{- end }}
+  </table>
+</div>
+<p class="projects-more">More small projects are on my <a href="https://github.com/mammuth">GitHub</a>.</p>
+
+{{- with $p.freelance }}
+<div class="projects-label">Freelance</div>
+<p class="freelance-intro">Until {{ .until }} I also worked as a freelancer on client contracts:</p>
+<div class="freelance-stats">
+  <div class="freelance-stat"><div class="freelance-n">{{ .websites }}</div><div class="freelance-l">Websites</div></div>
+  <div class="freelance-stat"><div class="freelance-n">{{ .webapps }}</div><div class="freelance-l">Web apps</div></div>
+  <div class="freelance-stat"><div class="freelance-n">{{ .mobileapps }}</div><div class="freelance-l">Mobile apps</div></div>
+</div>
+{{- end }}
+{{ end }}
