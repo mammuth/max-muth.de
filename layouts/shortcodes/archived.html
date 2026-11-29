@@ -1,0 +1,14 @@
+{{- /* Notice for old posts. Usage: {{< archived note="optional extra text (markdown)" lang="de" >}} */ -}}
+{{- $de := eq (.Get "lang") "de" -}}
+{{- $year := .Page.Date.Year -}}
+<aside class="archived-note">
+  <div class="archived-note-label">{{ if $de }}Archiv{{ else }}Archived{{ end }} · {{ $year }}</div>
+  <p>
+    {{- if $de -}}
+    Dieser Beitrag ist von {{ $year }}, Teile davon sind womöglich veraltet.
+    {{- else -}}
+    This post is from {{ $year }}, parts of it may be outdated.
+    {{- end -}}
+    {{ with .Get "note" }} {{ . | markdownify }}{{ end -}}
+  </p>
+</aside>

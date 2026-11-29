@@ -81,6 +81,34 @@ code {
   }
 }
 
+/* Notice for old posts (shortcode: archived) */
+.archived-note {
+  margin: 1.5em 0 2em;
+  padding: 0.9em 1.1em;
+  border-left: 3px solid var(--maincolor);
+  background: color-mix(in srgb, var(--maincolor) 8%, transparent);
+}
+
+.archived-note-label {
+  font-family: "Roboto Mono", monospace;
+  font-size: 0.75em;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--maincolor);
+  margin-bottom: 0.35em;
+}
+
+.archived-note p {
+  margin: 0;
+  font-size: 0.95em;
+  opacity: 0.85;
+}
+
+.archived-note code {
+  font-size: 0.9em;
+}
+
 html.dark {
   ::selection {
     background-color: var(--hovercolor) !important;
