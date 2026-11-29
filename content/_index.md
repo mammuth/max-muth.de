@@ -8,6 +8,7 @@ Hi there 👋
 I'm Max, Software Engineer living in Germany. 🇩🇪 🇪🇺
 
 Stuff I work with: Full-Stack Web (Rails, Django, Go) | Generative AI & LLMs | Cloud & DevOps.
+I care about privacy & self-hosting. 
 
 Rarely, I braindump a few thoughts in my [blog](/posts/).
 
