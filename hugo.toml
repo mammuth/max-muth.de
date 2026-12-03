@@ -10,6 +10,14 @@ pygmentsstyle = "monokai"
 pygmentscodefences = true
 pygmentscodefencesguesssyntax = true
 
+# Only tags (no categories); no RSS feeds for tag pages
+[taxonomies]
+  tag = "tags"
+
+[outputs]
+  taxonomy = ["html"]
+  term = ["html"]
+
 [menu]
   [[menu.main]]
     identifier = "home"
