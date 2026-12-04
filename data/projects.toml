@@ -56,7 +56,7 @@ description = "Crawls websites and checks them for GDPR violations."
 [[previous]]
 name = "BSB Seat Reservation"
 years = "2017–18"
-description = "Reservation system for 1,000 seats in the reading room of the Bavarian State Library. iOS app, code quality and release management."
+description = "Reservation system for 1,000 seats in the reading room of the Bavarian State Library, with an e-ink display on each desk. iOS app, code quality and release management."
 
 [[previous]]
 name = "RSS Filter Bot"
