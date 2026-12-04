@@ -78,16 +78,20 @@ description = "Syncs your custom Slack emojis to GitLab."
 
 [[previous]]
 name = "Ghost Call"
+years = "2011"
 description = "Android app to call your contacts with a hidden number."
 
 [[previous]]
 name = "Simple FRITZ!Box Configuration"
+years = "2010"
 description = "Android app to configure your FRITZ!Box from your phone."
 
 [[previous]]
 name = "Rendite Rechner"
+years = "2011"
 description = "Android app that checks a property's rental yield from four numbers."
 
 [[previous]]
 name = "Fail Button"
+years = "2009"
 description = "Android soundboard: the big red button that plays a fail sound."

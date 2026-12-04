@@ -1,5 +1,5 @@
 {{ define "main" }}
-{{- $p := site.Data.projects -}}
+{{- $p := hugo.Data.projects -}}
 <h1 class="page-title">{{ .Title }}</h1>
 {{ .Content }}
 
@@ -14,7 +14,7 @@
   {{- end }}
 </div>
 
-<div class="projects-label">Previous</div>
+<div class="projects-label">Other</div>
 <div class="projects-previous">
   <table>
     {{- range $p.previous }}
@@ -26,7 +26,7 @@
     {{- end }}
   </table>
 </div>
-<p class="projects-more">More small projects are on my <a href="https://github.com/mammuth" target="_blank" rel="noopener">GitHub</a>.</p>
+<p class="projects-more">More small projects are on my <a href="https://github.com/mammuth" target="_blank" rel="noopener">GitHub profile</a>.</p>
 
 {{- with $p.freelance }}
 <div class="projects-label">Freelance</div>

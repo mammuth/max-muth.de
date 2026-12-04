@@ -1,5 +1,5 @@
 baseURL = 'https://max-muth.de/'
-languageCode = 'en-us'
+locale = 'en-us'
 title = "Max Muth"
 description = "🦣 Personal website and blog of Maximilian Muth, a Software Engineer from Munich, Germany."
 theme = "archie"
