@@ -348,3 +348,46 @@ html.dark {
     color: #fff;
   }
 }
+
+/* Blog index: tag filter row */
+.tag-filter ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em 2ch;
+  list-style: none;
+  padding: 0;
+  margin: 1em 0 0;
+  font-family: "Roboto Mono", monospace;
+  font-size: 0.85em;
+}
+
+/* Undo the theme's "* " bullets and hanging indent for this inline row */
+.tag-filter li {
+  text-indent: 0;
+}
+
+.tag-filter li::before {
+  content: none;
+}
+
+.tag-filter a {
+  border-bottom: 2px solid transparent;
+}
+
+.tag-filter .tag-hash {
+  opacity: 0.55;
+}
+
+.tag-filter a:hover,
+.tag-filter a.active {
+  border-bottom-color: var(--maincolor);
+}
+
+.tag-filter a.active {
+  font-weight: bold;
+}
+
+.tag-count {
+  opacity: 0.55;
+  font-size: 0.85em;
+}

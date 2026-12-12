@@ -4,7 +4,7 @@ draft = false
 title = 'Stop Leaking Your Self-Hosted Services via Certificate Names and DNS'
 description = "Certificate Transparency logs and DNS records can reveal every service in your homelab. Leverage wildcard certificates and wildcard DNS to keep those names private."
 author = 'Max Muth'
-tags = ['homelab', 'security']
+tags = ['self-hosting', 'security']
 +++
 
 Storing sensitive data in a public, globally-distributed database that keeps all changes to it until infinity and is operated by third parties sounds scary to you and like something you'd never do?

@@ -3,7 +3,7 @@ date = '2017-07-19'
 title = 'Auto-delete files in a directory after a certain time in Nextcloud'
 description = 'Make Nextcloud delete files in a folder automatically after a set time, using the Retention and Automated Tagging apps. Handy for temp files and public file drops.'
 author = "Max Muth"
-tags = ['self-hosting', 'nextcloud', 'archive']
+tags = ['self-hosting']
 +++
 
 {{< archived note="Written for Nextcloud 12. The apps still exist, but the admin UI (Admin > Workflow / Flow) looks different today." >}}

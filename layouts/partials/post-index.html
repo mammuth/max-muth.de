@@ -1,0 +1,45 @@
+{{- /* Blog index body, shared by list.html (/posts/) and term.html (/tags/x/) */ -}}
+{{ if isset .Data "Term" }}
+<h1>Entries tagged - "{{ .Data.Term }}"</h1>
+{{ else }}
+<h1 class="page-title">All articles</h1>
+{{ .Content }}
+{{ end }}
+
+{{- with site.Taxonomies.tags }}
+{{- $current := $.Data.Term | default "" }}
+<nav class="tag-filter" aria-label="Filter by tag">
+  <ul>
+    <li><a href="{{ "/posts/" | relLangURL }}"{{ if not $current }} class="active" aria-current="page"{{ end }}>all</a></li>
+    {{- range .ByCount }}
+    <li><a href="{{ .Page.RelPermalink }}"{{ if eq .Name ($current | urlize) }} class="active" aria-current="page"{{ end }}><span class="tag-hash">#</span>{{ .Name }} <span class="tag-count">{{ .Count }}</span></a></li>
+    {{- end }}
+  </ul>
+</nav>
+{{- end }}
+
+{{- $excluded := .Site.Params.excludedTypes | default (slice "page") -}}
+{{- $pages := where .Data.Pages "Type" "not in" $excluded -}}
+<div class="post-list">
+  {{- range $pages.GroupByDate "2006" }}
+  <section class="post-year">
+    <div class="post-year-label">{{ .Key }}</div>
+    <div class="post-year-items">
+      {{- range .Pages }}
+      <article class="post-item">
+        <div class="post-item-meta meta">
+          <time datetime="{{ .Date.Format "2006-01-02" }}">{{ dateFormat ":date_medium" .Date }}</time>
+          · {{ .ReadingTime }} min
+          {{- with .Params.language }} <span class="post-item-lang" title="Language">{{ upper . }}</span>{{ end }}
+          {{- if .Draft }} <span class="draft-label">DRAFT</span>{{ end }}
+        </div>
+        <h2 class="post-item-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+        {{- with .Description }}
+        <p class="post-item-summary">{{ . }}</p>
+        {{- end }}
+      </article>
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+</div>

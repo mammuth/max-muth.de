@@ -3,7 +3,7 @@ date = '2013-05-18'
 title = 'Android Animationen Tutorial'
 description = 'Eigene Übergangsanimationen beim Öffnen und Schließen von Activities in Android mit overridePendingTransition.'
 author = "Max Muth"
-tags = ['android', 'archive']
+tags = ['android']
 
 [params]
   language = 'de'

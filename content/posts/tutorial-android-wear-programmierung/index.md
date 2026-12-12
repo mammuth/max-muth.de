@@ -3,7 +3,7 @@ date = '2015-03-30'
 title = 'Android Wear Programmierung – Tutorial'
 description = 'Schritt-für-Schritt-Tutorial für eine Android-Wear-App, die dich regelmäßig an die Uhrzeit erinnert – inklusive Sync zwischen Smartphone und Uhr.'
 author = "Max Muth"
-tags = ['android', 'archive']
+tags = ['android']
 
 [params]
   language = 'de'

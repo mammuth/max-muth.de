@@ -3,7 +3,7 @@ date = '2015-04-24'
 title = 'Debian/Ubuntu Server Setup: Initial checklist for hardening SSH'
 description = 'A short checklist for the first minutes on a fresh Debian/Ubuntu server: a sudo user, key-based SSH, no root login and automatic updates.'
 author = "Max Muth"
-tags = ['linux', 'security', 'archive']
+tags = ['linux', 'security']
 +++
 
 {{< archived note="**Security advice from 2015 — don't follow it blindly.** Today you'd rather use `ed25519` keys, add your user to the `sudo` group (`usermod -aG sudo username`) instead of appending to `/etc/sudoers`, set `PasswordAuthentication no`, and restart SSH via `systemctl restart ssh`." >}}

@@ -3,7 +3,7 @@ date = '2013-07-19'
 title = 'Resize Image Batch using Linux'
 description = 'Shrink a whole folder of images on Linux with a one-line ImageMagick loop.'
 author = "Max Muth"
-tags = ['linux', 'archive']
+tags = ['linux']
 +++
 
 {{< archived note="With ImageMagick 7, `convert` is deprecated — use `magick` instead." >}}

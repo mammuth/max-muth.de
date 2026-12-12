@@ -3,7 +3,7 @@ date = '2014-02-19'
 title = 'Android About & Share Dialog / WebView within Dialog'
 description = 'A small Java class for Android that shows About and Share dialogs with HTML content in a WebView.'
 author = "Max Muth"
-tags = ['android', 'archive']
+tags = ['android']
 +++
 
 {{< archived note="The library targets 2014-era Android APIs and is no longer maintained." >}}

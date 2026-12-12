@@ -3,6 +3,7 @@ date = '2025-07-09'
 title = 'Android Private DNS With Adguard Home'
 description = 'Keep ad blocking and encrypted DNS on your Android phone away from home by pointing Private DNS at your own AdGuard Home instance.'
 author = 'Max Muth'
+tags = ['self-hosting', 'security', 'android']
 +++
 
 Personally, I see two main reasons why someone would want to run their own AdGuard DNS server:

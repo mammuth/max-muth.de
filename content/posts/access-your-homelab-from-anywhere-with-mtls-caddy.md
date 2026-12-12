@@ -3,7 +3,7 @@ date = '2025-06-15'
 title = 'Securely Access Your Homelab From Anywhere With mTLS & Caddy'
 description = "Skip the always-on VPN: use client certificates and Caddy to reach your self-hosted services from anywhere. Once your devices are set up, there's nothing left to think about."
 author = "Max Muth"
-tags = ['self-hosting', 'homelab']
+tags = ['self-hosting', 'security']
 +++
 
 ## Introduction - mTLS vs WireGuard or Tailscale
